@@ -1,0 +1,1 @@
+{"name": "Workiva Tutorial", "short_name": "Workiva", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#eef1f5", "theme_color": "#0f5fb3", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}]}
